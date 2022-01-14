@@ -24,7 +24,9 @@ Total time spent: 1.5 hours
 
 # Outcomes
 * Setup BCB420 course repository (this repository) with a mini introduction on the wiki page.
-* Downloaded and initiated Docker for future use.
+* Initiated R Studio managed by Docker for future use.
+
+![](https://github.com/bcb420-2022/Anna_Lai/blob/main/RStudio_docker.png)
 
 # Outlook
 * Will familiarize myself furthermore with Docker by experimenting with containers and images.
