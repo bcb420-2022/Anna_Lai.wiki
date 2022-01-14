@@ -14,6 +14,8 @@ Total time spent: 1.5 hours
 * Downloaded [Docker](https://www.docker.com/products/docker-desktop) on Windows.
 * Ran the command `docker run -e PASSWORD=mypassword --r -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2022` on Windows Powershell. Got an expected warning `Unable to find image 'risserlin/bcb420-base-image:winter2022' locally` as in the instructions.
 
+![](https://github.com/bcb420-2022/Anna_Lai/blob/main/Initial_setup.png)
+
 # Outcomes
 * Setup BCB420 course repository (this repository) with a mini introduction on the wiki page.
 * Downloaded and initiated Docker for future use.
