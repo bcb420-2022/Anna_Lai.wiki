@@ -16,7 +16,7 @@ Total time spent: 1.5 hours
 
 ![](https://github.com/bcb420-2022/Anna_Lai/blob/main/Initial_setup2.png)
 
-* Navigated to Google Chrome and typed in `localhost:8787`. An instance of R studio was there.
+* Navigated to Google Chrome and typed in `localhost:8787`. An instance of R studio was there. Alternatively, click open in browser in Docker.
 
 ![](https://github.com/bcb420-2022/Anna_Lai/blob/main/open_in_browser_docker.png)
 
