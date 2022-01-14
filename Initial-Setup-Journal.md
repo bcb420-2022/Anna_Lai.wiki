@@ -19,7 +19,6 @@ Total time spent: 1.5 hours
 * Navigated to Google Chrome and typed in `localhost:8787`. An instance of R studio was there.
 
 ![](open_in_browser_docker.png)
-
 * Downloaded the GitHub repository locally for easier file management.
 
 # Outcomes
