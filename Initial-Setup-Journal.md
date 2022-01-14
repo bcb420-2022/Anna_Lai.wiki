@@ -19,5 +19,7 @@ Total time spent: 1.5 hours
 
 # References
 How to set up the journal and what to document: https://bcb420-2022.github.io/General_course_prep/journal.html#estimate-duration
+
 Docker documentation in BCB420 wiki for Windows: https://bcb420-2021.github.io/R_basics/r-install.html#r_docker
+
 Docker documentation: https://docs.docker.com/get-started/
