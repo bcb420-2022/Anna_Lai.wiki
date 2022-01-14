@@ -9,7 +9,7 @@ Estimated time: 2 hours
 Total time spent: 1.5 hours
 
 # Progress
-* Requested entry to BCB420 Github organization by sending an [issue](https://github.com/bcb420-2022/Student_Wiki/issues/7). Accept the invitation.
+* Requested entry to BCB420 Github organization by sending an [issue](https://github.com/bcb420-2022/Student_Wiki/issues/7). Accepted the invitation.
 * Created the homepage and Initial Journal setup page under bcb420-22/Anna_Lai.
 * Downloaded [Docker](https://www.docker.com/products/docker-desktop) on Windows.
 * Ran the command `docker run -e PASSWORD=mypassword --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2022` on Windows Powershell. `mypassword` was replaced with a string of my own choice. Got an expected warning `Unable to find image 'risserlin/bcb420-base-image:winter2022' locally` as in the instructions and completed the setup.
