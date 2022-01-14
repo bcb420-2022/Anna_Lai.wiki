@@ -1,12 +1,15 @@
 # Overview
 The objective of the initial course journal was to set up a repository inside BCB420 and download Docker, a software platform that can help with optimizing the workflow for Bioinformaticians.
 
-Date: January 14, 2022
+Started: January 08, 2022
+Completion Date: January 14, 2022
+
 Estimated time: 2 hours
+
 Total time spent: 1.5 hours
 
 # Progress
-* Requested entry to BCB420 Github organization by sending an issue. Accept the invitation.
+* Requested entry to BCB420 Github organization by sending an [issue](https://github.com/bcb420-2022/Student_Wiki/issues/7). Accept the invitation.
 * Created the homepage and Initial Journal setup page on 
 * Downloaded [Docker](https://www.docker.com/products/docker-desktop) on Windows.
 
