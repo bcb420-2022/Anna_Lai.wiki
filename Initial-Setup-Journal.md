@@ -30,6 +30,7 @@ Total time spent: 1.5 hours
 
 # Outlook
 * Will familiarize myself furthermore with Docker by experimenting with containers and images.
+* Try to download some packages in the R hosted by Docker.
 
 # References
 How to set up the journal and what to document: https://bcb420-2022.github.io/General_course_prep/journal.html#estimate-duration
