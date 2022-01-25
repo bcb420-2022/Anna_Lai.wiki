@@ -1,6 +1,6 @@
 Anna Lai
 
-University of Toronto, Final Year
+**University of Toronto, Final Year**
 
 Bioinformatics Specialist, CSB Major, CS Minor
 
