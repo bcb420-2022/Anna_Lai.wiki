@@ -2,6 +2,7 @@
 - [About Me](#about-me)  
 - [Course Journals](#course-journals)  
 
+...snip...    
 <a name="about-me"/>
 ## About Me
 Anna Lai
@@ -12,6 +13,7 @@ Bioinformatics Specialist, CSB Major, CS Minor
 
 Email: annateresa.lai@mail.utoronto.ca
 
+...snip...    
 <a name="course-journals"/>
 ## Course Journals
 [Journal: Initial Setup](#https://github.com/bcb420-2022/Anna_Lai/wiki/Journal:-Initial-Setup)
