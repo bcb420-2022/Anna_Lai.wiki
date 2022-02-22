@@ -1,6 +1,6 @@
 ##### Table of Contents  
-[About Me](#about-me)  
-[Course Journals](#course-journals)  
+-[About Me](#about-me)  
+-[Course Journals](#course-journals)  
 
 ## About Me
 Anna Lai
