@@ -23,4 +23,4 @@ Email: annateresa.lai@mail.utoronto.ca
 <a name="assignments"/>
 
 ## Assignments
-1. [Assignment 1 Repository]
+1. [Assignment 1 Repository]()
