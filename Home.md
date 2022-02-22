@@ -12,3 +12,4 @@ Bioinformatics Specialist, CSB Major, CS Minor
 Email: annateresa.lai@mail.utoronto.ca
 
 ## Course Journals
+[Journal: Initial Setup](https://github.com/bcb420-2022/Anna_Lai.wiki.git)
