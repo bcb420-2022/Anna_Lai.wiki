@@ -10,6 +10,10 @@ Total time spent: 1.5 hours, on-going
 
 # Progress
 
+### Data selection
+- Open and login to RStudio on Docker. Connect with GitHub.
+- Cannot download GEOmetadb.sqlite as I got the following error: `Error in download.file(url_geo, destfile = localfile, mode = "wb") : `
+  `download from 'http://starbuck1.s3.amazonaws.com/sradb/GEOmetadb.sqlite.gz' failed`. Manually downloaded the data into the file directory and ran `gunzip("GEOmetadb.sqlite.gz", remove=TRUE)` to extract the data. The file was 12.3 GB, which was huge. 
 
 # Outcomes
 
