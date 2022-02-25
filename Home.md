@@ -23,4 +23,4 @@ Email: annateresa.lai@mail.utoronto.ca
 <a name="assignments"/>
 
 ## Assignments
-1. [Assignment 1 Repository]()
+1. [Assignment 1 Repository](https://github.com/bcb420-2022/Anna_Lai/tree/main/Assignment%201)
