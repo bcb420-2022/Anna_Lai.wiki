@@ -11,6 +11,8 @@ Actual Time: 1 hour + pending
 
 # Progress
 1. Selected a data annotation database miRTarBase of my own interest. 
+2. Explore the data set by looking at what annotation does each miRNA has and the relationship between the miRNAs annotated and known human genes.
+3. Answer the questions from course Quercus page. 
 
 # Results
 1. What sort of data is it? What sort of information does it offer us?
