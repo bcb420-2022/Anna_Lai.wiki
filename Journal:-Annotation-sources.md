@@ -21,5 +21,4 @@ Actual Time: 1 hour + pending
 6. What identifiers are associated with these annotations?
 
 # References
-* cite
-Huang, H. Y., Lin, Y. C., Li, J., Huang, K. Y., Shrestha, S., Hong, H. C., Tang, Y., Chen, Y. G., Jin, C. N., Yu, Y., Xu, J. T., Li, Y. M., Cai, X. X., Zhou, Z. Y., Chen, X. H., Pei, Y. Y., Hu, L., Su, J. J., Cui, S. D., Wang, F., … Huang, H. D. (2020). miRTarBase 2020: updates to the experimentally validated microRNA-target interaction database. Nucleic acids research, 48(D1), D148–D154. https://doi.org/10.1093/nar/gkz896
+* Huang, H. Y., Lin, Y. C., Li, J., Huang, K. Y., Shrestha, S., Hong, H. C., Tang, Y., Chen, Y. G., Jin, C. N., Yu, Y., Xu, J. T., Li, Y. M., Cai, X. X., Zhou, Z. Y., Chen, X. H., Pei, Y. Y., Hu, L., Su, J. J., Cui, S. D., Wang, F., … Huang, H. D. (2020). miRTarBase 2020: updates to the experimentally validated microRNA-target interaction database. Nucleic acids research, 48(D1), D148–D154. https://doi.org/10.1093/nar/gkz896
