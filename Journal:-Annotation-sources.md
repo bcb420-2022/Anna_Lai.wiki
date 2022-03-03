@@ -16,21 +16,27 @@ Actual Time: 1.5 hours
 
 # Results
 1. What sort of data is it? What sort of information does it offer us?
+
 [miRTarBase](https://mirtarbase.cuhk.edu.cn/~miRTarBase/miRTarBase_2022/php/index.php) is a database that annotates miRNA. This gives informative information on miRNA-target interactions (MTIs) and which gene the miRNA targets. Validation methods such as qPCR, a reporter assay, etc. rated from strong to less strong are provided for each miRNA if the information is present. 
 
 2. When and where was it published? Was it published?
+
 The database was first published in the [2011 paper](hhttps://doi.org/10.1093/nar/gkq1107) on the [Nucleic Acids Research](https://academic.oup.com/nar). 
 
 3. Is this annotation set updated regularly or is it a static source?
+
 The annotation set is maintained by the researchers over the past decade. There were major updates every two years recently, in 2014, 2016, 2018, 2020, and 2022. The most updated version to date is miRTarBase 9.0 published in the [2022 paper](https://doi.org/10.1093/nar/gkab1079). 
 
 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+
 Their data can be accessed on their website, [miRTarBase](https://mirtarbase.cuhk.edu.cn/~miRTarBase/miRTarBase_2022/php/index.php). 
 
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
+
 The data is presented on the website as tables. The users can download the data of the query result of a particular miRNA in csv files. 
 
 6. What identifiers are associated with these annotations?
+
 For the miRNA, ID in the format of MIRT-numbers, to illustrate, `MIRT000012`, is used. The gene names are gene symbols approved by HGNC, which can be easily queried on another gene database such as [NCBI](https://www.ncbi.nlm.nih.gov/).
 
 # Conclusions
