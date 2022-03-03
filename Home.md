@@ -20,6 +20,7 @@ Email: annateresa.lai@mail.utoronto.ca
 1.  [Journal: Initial Setup](https://github.com/bcb420-2022/Anna_Lai/wiki/Journal:-Initial-Setup)
 2. [Journal: Assignment 1](https://github.com/bcb420-2022/Anna_Lai/wiki/Journal:-Assignment-1)
 3. [Journal: Annotation Sources](https://github.com/bcb420-2022/Anna_Lai/wiki/Journal:-Annotation-sources)
+4. [Journal: G:Profiler](https://github.com/bcb420-2022/Anna_Lai/wiki/Journal:-G:Profiler)
 
 <a name="assignments"/>
 
