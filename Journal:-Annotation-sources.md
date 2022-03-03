@@ -17,7 +17,10 @@ Actual Time: 1.5 hours
 # Results
 1. What sort of data is it? What sort of information does it offer us?
 
-[miRTarBase](https://mirtarbase.cuhk.edu.cn/~miRTarBase/miRTarBase_2022/php/index.php) is a database that annotates miRNA. This gives informative information on miRNA-target interactions (MTIs) and which gene the miRNA targets. Validation methods such as qPCR, a reporter assay, etc. rated from strong to less strong are provided for each miRNA if the information is present. 
+    [miRTarBase](https://mirtarbase.cuhk.edu.cn/~miRTarBase/miRTarBase_2022/php/index.php) is a database that 
+    annotates miRNA. This gives informative information on miRNA-target interactions (MTIs) and which gene the 
+    miRNA targets. Validation methods such as qPCR, a reporter assay, etc. rated from strong to less strong are 
+    provided for each miRNA if the information is present. 
 
 2. When and where was it published? Was it published?
 
