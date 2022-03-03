@@ -24,23 +24,27 @@ Actual Time: 1.5 hours
 
 2. When and where was it published? Was it published?
 
-The database was first published in the [2011 paper](hhttps://doi.org/10.1093/nar/gkq1107) on the [Nucleic Acids Research](https://academic.oup.com/nar). 
+    The database was first published in the [2011 paper](hhttps://doi.org/10.1093/nar/gkq1107) on the [Nucleic 
+    Acids Research](https://academic.oup.com/nar). 
 
 3. Is this annotation set updated regularly or is it a static source?
 
-The annotation set is maintained by the researchers over the past decade. There were major updates every two years recently, in 2014, 2016, 2018, 2020, and 2022. The most updated version to date is miRTarBase 9.0 published in the [2022 paper](https://doi.org/10.1093/nar/gkab1079). 
+    The annotation set is maintained by the researchers over the past decade. There were major updates every two 
+    years recently, in 2014, 2016, 2018, 2020, and 2022. The most updated version to date is miRTarBase 9.0 
+    published in the [2022 paper](https://doi.org/10.1093/nar/gkab1079). 
 
 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 
-Their data can be accessed on their website, [miRTarBase](https://mirtarbase.cuhk.edu.cn/~miRTarBase/miRTarBase_2022/php/index.php). 
+    Their data can be accessed on their website, [miRTarBase](https://mirtarbase.cuhk.edu.cn/~miRTarBase/miRTarBase_2022/php/index.php). 
 
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 
-The data is presented on the website as tables. The users can download the data of the query result of a particular miRNA in csv files. 
+    The data is presented on the website as tables. The users can download the data of the query result of a particular miRNA in csv files. 
 
 6. What identifiers are associated with these annotations?
 
-For the miRNA, ID in the format of MIRT-numbers, to illustrate, `MIRT000012`, is used. The gene names are gene symbols approved by HGNC, which can be easily queried on another gene database such as [NCBI](https://www.ncbi.nlm.nih.gov/).
+    For the miRNA, ID in the format of MIRT-numbers, to illustrate, `MIRT000012`, is used. The gene names are gene 
+    symbols approved by HGNC, which can be easily queried on another gene database such as [NCBI](https://www.ncbi.nlm.nih.gov/).
 
 # Conclusions
 It is the first time I have encountered a different type of database other than gene and protein annotation. miRNA is responsible for regulating gene expression with mRNA. When mutated, it could be cancerous. Hence, I think miRNA database would be helpful in understanding the cancer mechanics and identifying cancer variants caused by miRNA mutation rather than gene mutation. I think miRNA annotation is rather new at this stage, perhaps in the future, there will be a need to reach a consensus on how to give unique identifiers for the miRNAs. For now, the authors seem to be using their own ID. 
