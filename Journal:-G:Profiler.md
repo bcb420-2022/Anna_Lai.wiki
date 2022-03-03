@@ -3,14 +3,45 @@ Perform enrichment analysis on a given list of genes and investigate the data by
 
 Started: March 05, 2022
 
-Completed: pending
+Completed: March 05, 2022
 
 Estimated Time: 3 hours
 
-Actual Time: pending
+Actual Time: 1 hour
 
 # Progress
+* Download [gene list](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) file from GitHub. Navigate to [g:profiler website](https://biit.cs.ut.ee/gprofiler/gost). 
+* Select the search criteria as instructed, data sources from GO Biological process, Reactome, and Wiki pathways. However, I couldn't find a place for the selection `Multiple hypothesis testing - Benjamini hochberg`.
+* To find the number of genes that are in both the query and the term, click the small arrow on the stats page and report the number observed in the column `T AND Q`. 
 
-# Resutls and Outlooks
+# Results
+1. What is the top term returned in each data source?
+
+    Top Term resulted in Go is Immune response, Term ID: `GO:0006955`; Reactome is 
+    Immune System, Term ID: `REAC:R-HSA-168256`; Wiki pathways is Allograft Rejection, 
+    Term ID: `WP:WP2328`.
+
+2. How many genes are in each of the above genesets returned? 
+
+* The number of genes in GO Term Immune response: 251.
+* The number of genes in Reactome Term Immune System: 218.
+* The number of genes in the WiKi pathway term Allograft Rejection: 31.
+
+3. How many genes from our query are found in the above genesets?
+
+* The number of genes in GO Biological process genesets: 424.
+* The number of genes in Reactome genesets: 331.
+* The number of genes in the WiKi pathway genesets: 286.
+
+4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+
+5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+
+6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+
+# Conclusion
+Analysis of gene function with g:profiler is a convenient tool to identify the biological process or pathway the genes of interest are associated with. 
 
 # References
+
+Uku Raudvere, Liis Kolberg, Ivan Kuzmin, Tambet Arak, Priit Adler, Hedi Peterson, Jaak Vilo: g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update) Nucleic Acids Research 2019; doi: 10.1093/nar/gkw199
