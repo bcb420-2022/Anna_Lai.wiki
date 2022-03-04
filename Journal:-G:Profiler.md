@@ -54,7 +54,7 @@ Actual Time: 1 hour
     Reactome and Wiki Pathways. 
 
 # Conclusion
-Analysis of gene function with g:profiler is a convenient tool to identify the biological process or pathway the genes of interest are associated with. It is an interesting observation that the top gene resulting, TEFC, is associated with fewer terms than LILRB4, a gene that is ranked lower than TEFC in the result. 
+Analysis of gene function with g:profiler is a convenient tool to identify the biological process or pathway the genes of interest are associated with. It is an interesting observation that the top gene TEFC is associated with fewer terms than LILRB4, a gene that is ranked lower than TEFC in the result. 
 
 # References
 
