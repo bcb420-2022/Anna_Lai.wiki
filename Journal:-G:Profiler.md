@@ -14,6 +14,7 @@ Actual Time: 1 hour
 * Select the search criteria as instructed, data sources from GO Biological process, Reactome, and Wiki pathways. However, I couldn't find a place for the selection `Multiple hypothesis testing - Benjamini hochberg`.
 * To find the number of genes that are in both the query and the term, click the small arrow on the stats page and report the number observed in the column `T AND Q`. 
 * Ran the query again with Significance threshold = Benjamini-Hochberg FDR.
+* Ran the query again with Human phenotype ontology for question 5.
 
 # Results
 1. What is the top term returned in each data source?
@@ -44,6 +45,11 @@ Actual Time: 1 hour
     `WP:WP2328`.
 
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+   
+    From the given 485 genes, the top term search in the HP term is increased 
+  inflammatory response. Thence, I suspect this gene list is associated with  Epithelial 
+  Ovarian Cancer, which inflammation is the cause and initiation of cancer (Savant, S. S. et al, 2018).
+    
 
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
@@ -57,5 +63,7 @@ Actual Time: 1 hour
 Analysis of gene function with g:profiler is a convenient tool to identify the biological process or pathway the genes of interest are associated with. It is an interesting observation that the top gene TEFC is associated with fewer terms than LILRB4, a gene that is ranked lower than TEFC in the result. 
 
 # References
+
+Savant, S. S., Sriramkumar, S., & O'Hagan, H. M. (2018). The Role of Inflammation and Inflammatory Mediators in the Development, Progression, Metastasis, and Chemoresistance of Epithelial Ovarian Cancer. Cancers, 10(8), 251. https://doi.org/10.3390/cancers10080251
 
 Uku Raudvere, Liis Kolberg, Ivan Kuzmin, Tambet Arak, Priit Adler, Hedi Peterson, Jaak Vilo: g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update) Nucleic Acids Research 2019; doi: 10.1093/nar/gkw199
