@@ -13,6 +13,7 @@ Actual Time: 1 hour
 * Download [gene list](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) file from GitHub. Navigate to [g:profiler website](https://biit.cs.ut.ee/gprofiler/gost). 
 * Select the search criteria as instructed, data sources from GO Biological process, Reactome, and Wiki pathways. However, I couldn't find a place for the selection `Multiple hypothesis testing - Benjamini hochberg`.
 * To find the number of genes that are in both the query and the term, click the small arrow on the stats page and report the number observed in the column `T AND Q`. 
+* Ran the query again with Significance threshold = Benjamini-Hochberg FDR.
 
 # Results
 1. What is the top term returned in each data source?
@@ -35,12 +36,25 @@ Actual Time: 1 hour
 
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
+    Yes, limiting the number of genes evaluated will change the top-terms resulted from 
+    GO and Reactome but not Wiki Pathway. The new top Term resulted in Go is antigen 
+    processing and presentation, Term ID: `GO:0019882`; Reactome is Immunoregulatory 
+    interactions between a Lymphoid and a non-Lymphoid cell, Term ID: `REAC:R-HSA- 
+    198933`; Wiki pathways is the same as before, Allograft Rejection, Term ID: 
+    `WP:WP2328`.
+
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
+    TFEC is not associated with the top terms from the three data sources, GO, Reactome, 
+    and Wiki pathway. It is associated with response to stimulus, response to stress, 
+    cellular response to stimulus, positive regulation of the biological process, and 
+    more in GO analysis, but no terms are found to be associated with TFEC using 
+    Reactome and Wiki Pathways. 
+
 # Conclusion
-Analysis of gene function with g:profiler is a convenient tool to identify the biological process or pathway the genes of interest are associated with. 
+Analysis of gene function with g:profiler is a convenient tool to identify the biological process or pathway the genes of interest are associated with. It is an interesting observation that the top gene resulting, TEFC, is associated with fewer terms than LILRB4, a gene that is ranked lower than TEFC in the result. 
 
 # References
 
