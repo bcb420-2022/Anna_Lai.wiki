@@ -15,6 +15,9 @@ Total time spent: 1.5 hours, on-going
 - Cannot download GEOmetadb.sqlite as I got the following error: `Error in download.file(url_geo, destfile = localfile, mode = "wb") : `
   `download from 'http://starbuck1.s3.amazonaws.com/sradb/GEOmetadb.sqlite.gz' failed`. Manually downloaded the data into the file directory and ran `gunzip("GEOmetadb.sqlite.gz", remove=TRUE)` to extract the data. The file was 12.3 GB, which was huge. 
 
+### Gene annotation
+- made an excel file to familiarize myself with the conditions of the samples `Description.xlsx`
+
 # Outcomes
 
 # Outlook
