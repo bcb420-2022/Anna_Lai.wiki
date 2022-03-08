@@ -47,8 +47,10 @@ Actual Time: 1 hour
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
    
     From the given 485 genes, the top term search in the HP term is increased 
-  inflammatory response. Thence, I suspect this gene list is associated with  Epithelial 
-  Ovarian Cancer, which inflammation is the cause and initiation of cancer (Savant, S. S. et al, 2018).
+    inflammatory response. Thence, I suspect this gene list is associated with  Epithelial 
+    Ovarian Cancer, which inflammation is the cause and initiation of cancer (Savant, S. S. et al, 2018).
+    Updated March 08: Immune covariance cancer is likely the subtype that is represented by this gene set as discussed in class.
+
     
 
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
