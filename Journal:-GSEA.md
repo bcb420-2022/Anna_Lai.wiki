@@ -10,7 +10,7 @@ Estimated Time: 3 hours
 Actual Time: pending
 
 # Progress
-* Download [MesenvsImmuno_RNASeq_ranks.rnk](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk) file from GitHub. Navigate to [EM Geneset](http://download.baderlab.org/EM_Genesets/March_01_2022/). 
+* Downloaded [MesenvsImmuno_RNASeq_ranks.rnk](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk) file from GitHub. Navigated to [EM Geneset](http://download.baderlab.org/EM_Genesets/March_01_2022/). 
 
 
 # Results
