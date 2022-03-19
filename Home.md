@@ -22,7 +22,7 @@ Email: annateresa.lai@mail.utoronto.ca
 3. [Journal: Annotation Sources](https://github.com/bcb420-2022/Anna_Lai/wiki/Journal:-Annotation-sources)
 4. [Journal: G:Profiler](https://github.com/bcb420-2022/Anna_Lai/wiki/Journal:-G:Profiler)
 5. [Journal: Assignment 2](https://github.com/bcb420-2022/Anna_Lai/wiki/Journal:-Assignment-2)
-6. Journal: GSEA
+6. [Journal: GSEA](https://github.com/bcb420-2022/Anna_Lai/wiki/Journal:-GSEA)
 
 <a name="assignments"/>
 
